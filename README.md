@@ -15,6 +15,20 @@ A beginner Python program that checks whether four integers can form a syntactic
 
 **Why it matters:** this was built while reinforcing IPv4 addressing, so it connects Python control-flow practice to the networking concepts I was studying at the same time.
 
+### Router Configuration Parser
+A beginner Python script that reads a mock router configuration file and extracts IPv4 addresses.
+
+[Open the Router Configuration Parser](mini-projects/router_config_parser/)
+
+**Why it matters:** connects Python file handling and string manipulation to router configuration information and IPv4 addressing.
+
+### Authentication Log Parser
+A beginner Python script that filters failed authentication events for a specified username, extracts associated source IP addresses and counts failed login attempts.
+
+[Open the Authentication Log Parser](mini-projects/auth_log_parser/)
+
+**Why it matters:** connects Python programming to authentication-log processing and basic SOC-related analysis.
+
 ---
 
 ## Current Repository Structure
@@ -23,5 +37,3 @@ A beginner Python program that checks whether four integers can form a syntactic
 - `Test-of-Day 1-3` — self-testing / reinforcement
 - `mini-projects` — small projects tied to learning concepts
 - `rock-paper-scissors` — beginner logic practice
-
-
