@@ -1,0 +1,6 @@
+2026-12-21 08:12:10 FAILED_LOGIN username=admin source_ip=192.168.1.25
+2026-12-21 08:14:02 SUCCESS_LOGIN username=analyst source_ip=192.168.1.40
+2026-12-21 08:15:33 FAILED_LOGIN username=admin source_ip=10.0.0.8
+2026-12-21 08:17:19 FAILED_LOGIN username=guest source_ip=172.16.0.12
+2026-12-21 08:20:41 SUCCESS_LOGIN username=admin source_ip=192.168.1.25
+2026-12-21 08:22:09 FAILED_LOGIN username=admin source_ip=10.0.0.8

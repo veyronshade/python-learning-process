@@ -1,0 +1,95 @@
+# Authentication Log Parser
+
+A beginner Python project that reads authentication log entries, filters failed login events for a specified username, extracts associated source IP addresses and counts the matching failed login attempts.
+
+This project was completed as a Python learning exercise connected to security operations and authentication-log analysis.
+
+## Purpose
+
+The purpose of this script is to practise processing authentication log data using Python and retrieve failed login information associated with a username.
+
+## Sample Input
+
+The `auth_events.txt` file contains the following authentication events:
+
+```text
+2026-12-21 08:12:10 FAILED_LOGIN username=admin source_ip=192.168.1.25
+2026-12-21 08:14:02 SUCCESS_LOGIN username=analyst source_ip=192.168.1.40
+2026-12-21 08:15:33 FAILED_LOGIN username=admin source_ip=10.0.0.8
+2026-12-21 08:17:19 FAILED_LOGIN username=guest source_ip=172.16.0.12
+2026-12-21 08:20:41 SUCCESS_LOGIN username=admin source_ip=192.168.1.25
+2026-12-21 08:22:09 FAILED_LOGIN username=admin source_ip=10.0.0.8
+```
+
+## How It Works
+
+1. Opens and reads the authentication log file.
+2. Accepts a username from the user.
+3. Defines a function that processes the log content.
+4. Filters entries containing `FAILED_LOGIN`.
+5. Searches the filtered entries for the supplied username.
+6. Extracts the source IP addresses from matching entries.
+7. Counts the matching failed login attempts.
+8. Returns a formatted summary.
+
+## Sample Results
+
+### Test 1: Username `admin`
+
+```text
+Username: admin
+Failed Login Attempts:
+
+192.168.1.25
+10.0.0.8
+10.0.0.8
+
+Total Failed Login Attempts: 3
+```
+
+### Test 2: Username `guest`
+
+```text
+Username: guest
+Failed Login Attempts:
+
+172.16.0.12
+
+Total Failed Login Attempts: 1
+```
+
+The results above match the supplied terminal runs using the provided sample log.
+
+## Python Concepts Practised
+
+- File handling
+- Functions
+- Parameters and arguments
+- Return values
+- Conditional statements
+- `for` and `while` loops
+- String manipulation
+- String splitting
+- Lists and list indexing
+- F-strings and output formatting
+
+## SOC Relevance
+
+Authentication logs can help analysts investigate failed login activity and understand which accounts and source IP addresses appear in authentication events.
+
+This project provides beginner-level practice extracting information from authentication logs. It demonstrates a basic programming approach to filtering security-related log entries.
+
+## Limitations
+
+- Username matching uses substring matching rather than exact field matching.
+- The script does not validate extracted IP addresses.
+- It does not distinguish an invalid username from a valid username with no failed login events.
+- It does not calculate attempt frequency or identify activity over time.
+- It does not determine whether the activity represents malicious behaviour.
+- It is a learning project, not a production-ready security monitoring or detection tool.
+
+## Learning Outcome
+
+This exercise helped me practise using Python functions, loops, conditions and lists to process text-based authentication data.
+
+It also provided practical exposure to how authentication events can be filtered and examined during basic security-log analysis.

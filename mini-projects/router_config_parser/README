@@ -1,0 +1,85 @@
+# Router Configuration Parser
+
+A beginner Python project that reads a mock router configuration file and extracts IPv4 addresses from lines containing `IP address`.
+
+This project was completed while learning Python alongside networking fundamentals. It provided an opportunity to practise file handling and string manipulation using information from a router configuration.
+
+## Purpose
+
+The purpose of this script is to identify and extract IPv4 address values from a text-based router configuration file.
+
+## Sample Input
+
+The `router_config.txt` file contains a mock configuration for Router-01:
+
+```text
+Hostname: Router-01
+
+Interface: GigabitEthernet0/0
+Description: LAN Interface
+IP address: 192.168.1.1
+Subnet Mask: 255.255.255.0
+no shutdown
+
+Interface: GigabitEthernet0/1
+Description: WAN Interface
+IP address: 10.0.0.1
+Subnet Mask: 255.255.255.252
+no shutdown
+```
+
+## How It Works
+
+1. Opens the configuration file using `open()`.
+2. Reads its contents using `.read()`.
+3. Splits the content into individual lines using `.split()`.
+4. Iterates through the lines using a `for` loop.
+5. Checks whether each line contains the text `IP address`.
+6. Extracts the address from matching lines using string splitting.
+7. Stores the extracted values in a list.
+8. Prints the collected addresses.
+
+## Sample Output
+
+```text
+IPv4 Address Found:
+
+192.168.1.1
+10.0.0.1
+```
+
+The output matches the result obtained when running the script with the supplied configuration file.
+
+## Python Concepts Practised
+
+- File handling with `open()`
+- Reading file contents with `.read()`
+- String splitting with `.split()`
+- `for` loops
+- Conditional statements
+- String membership using `in`
+- Lists and `.append()`
+- F-strings and output formatting
+
+## Networking Connection
+
+This project connects Python programming to networking fundamentals.
+
+The input file contains router configuration information, including interface descriptions, IPv4 addresses and subnet masks.
+
+The project provided practice working with network-related configuration data using Python.
+
+## Limitations
+
+- Extracts address values but does not validate IPv4 address syntax.
+- Does not validate subnet masks.
+- Does not identify or group addresses by interface in the output.
+- Depends on the expected text format and spacing.
+- Does not configure routers or perform routing.
+- Does not include error handling for missing files or unexpected input formats.
+
+## Learning Outcome
+
+This project helped me practise reading external text files, identifying relevant information and extracting values using Python.
+
+It also demonstrated one way programming can be applied to information found in networking related files.
